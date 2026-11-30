@@ -57,6 +57,6 @@ The course schedule will be updated regularly. Dates and topics may change as th
 |    | Nov 18 | [Wasserstein GAN](https://raw.githubusercontent.com/colen-teaching/DATA442-Fall-2026/refs/heads/main/lectures/Lecture%2023%20-%20Wasserstein%20GANs.pdf) |  [W-GAN](/wgan) |
 | 14 | Nov 23 | Remote instruction day | Office Hours |
 |    | Nov 25 | No class - Thanksgiving Holiday | <span style="color:red">PS 4 Due: VAEs [link](https://raw.githubusercontent.com/colen-teaching/DATA442-Fall-2026/refs/heads/main/files/DATA_442_PS4.pdf) </span>|
-| 15 | Nov 30 | Contrastive Learning |
+| 15 | Nov 30 | [Contrastive Learning](https://raw.githubusercontent.com/colen-teaching/DATA442-Fall-2026/refs/heads/main/lectures/Lecture%2024%20-%20Contrastive%20Learning.pdf) | [Triplet, SimCLR](/contrastive) |
 |    | Dec 2 | Physics-informed neural networks |
 | Finals | Dec 7-15 | Final Project Report and Presentation |
